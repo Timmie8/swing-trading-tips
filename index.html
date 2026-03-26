@@ -32,11 +32,27 @@
             background: #1e293b;
             border-radius: 12px;
             box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+            text-align: left; /* Tekst links uitlijnen voor betere leesbaarheid van de lijstjes */
         }
-        h1 { font-size: 2.5rem; color: #38bdf8; }
-        h2 { color: #38bdf8; }
-        p { font-size: 1.1rem; color: #cbd5e1; }
+        h1, h2, h3 { color: #38bdf8; text-align: center; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        p { font-size: 1.1rem; color: #cbd5e1; margin-bottom: 1.5rem; }
         
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 2rem;
+        }
+        .feature-list li {
+            background: rgba(56, 189, 248, 0.1);
+            margin-bottom: 0.8rem;
+            padding: 1rem;
+            border-left: 4px solid #38bdf8;
+            border-radius: 4px;
+        }
+        .feature-list strong { color: #38bdf8; }
+
+        .btn-container { text-align: center; }
         .btn {
             display: inline-block;
             background: #38bdf8;
@@ -46,38 +62,66 @@
             border-radius: 8px;
             font-weight: 800;
             font-size: 1.2rem;
-            margin-top: 30px;
+            margin-top: 10px;
             transition: transform 0.2s, background 0.2s;
         }
         .btn:hover {
             background: #7dd3fc;
             transform: translateY(-3px);
         }
+        .tech-box {
+            font-size: 0.9rem;
+            color: #94a3b8;
+            border-top: 1px solid #334155;
+            margin-top: 2rem;
+            padding-top: 1rem;
+        }
         .footer-note {
             margin-top: 50px;
+            padding-bottom: 30px;
             font-size: 0.8rem;
             color: #64748b;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Swing Stock Traders</h1>
-        <p>Elevate Your Portfolio with Data-Driven Trading Strategies.</p>
+        <h1>📈 Swing Stock Traders</h1>
+        <p>Educational Hub & High-Performance Trading Resources</p>
     </header>
 
     <div class="container">
-        <h2>Expert Swing Trading Insights</h2>
-        <p>Are you looking to capture short-to-medium term gains in the stock market? <strong>Swing Stock Traders</strong> provides the tools, analysis, and community you need to succeed in today's volatile markets.</p>
+        <h2>🚀 Our Mission</h2>
+        <p>Welcome to the official portal for <strong>Swing Stock Traders</strong>. We bridge the gap between complex market data and actionable trading strategies. Our focus is on <strong>swing trading</strong>, <strong>technical analysis</strong>, and identifying high-probability setups in the global stock market.</p>
+
+        <h2>🔍 Key Trading Topics</h2>
+        <p>Our platform covers the essential pillars for modern traders to succeed in today's volatile markets:</p>
+        <ul class="feature-list">
+            <li><strong>Swing Trading Strategies:</strong> Master the art of capturing significant price swings over days or weeks.</li>
+            <li><strong>Technical Analysis:</strong> Gain a deep understanding of charts, indicators, and price action patterns.</li>
+            <li><strong>Risk Management:</strong> Learn how to protect your capital while maximizing your potential gains.</li>
+            <li><strong>Stock Market Insights:</strong> Access daily updates on trending sectors and high-momentum stocks.</li>
+        </ul>
+
+        <h2>🔗 Official Platform</h2>
+        <p>For full access to our premium trading tools, real-time signals, community forums, and in-depth courses, please visit our main website:</p>
         
-        <p>Our methodology focuses on high-probability setups and disciplined risk management.</p>
-        
-        <a href="https://www.swingstocktraders.com" class="btn">ACCESS THE FULL PLATFORM</a>
+        <div class="btn-container">
+            <a href="https://www.swingstocktraders.com" class="btn">VISIT WWW.SWINGSTOCKTRADERS.COM</a>
+        </div>
+
+        <div class="tech-box">
+            <p><strong>🛠 Technology Used:</strong> HTML5/CSS3 for SEO performance and GitHub Pages for secure, global hosting.</p>
+        </div>
     </div>
 
     <div class="footer-note">
-        <p>&copy; 2026 Swing Stock Traders. All rights reserved. Trading involves risk.</p>
+        <p><strong>Disclaimer:</strong> Trading stocks involves significant risk. The information provided here and on our website is for educational purposes only and does not constitute financial advice. Always perform your own due diligence before investing.</p>
+        <p>&copy; 2026 Swing Stock Traders. All rights reserved.</p>
     </div>
 
 </body>
